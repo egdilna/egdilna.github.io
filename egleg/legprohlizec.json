@@ -600,6 +600,28 @@
    ],
    "zkontrolovano": "2026-11-19T11:26:02.419Z",
    "popis": "Tzv. Zákon o datovkách. Řeší datové schránky a jejich povinnost či možnost využívání, odesílání a doručování dokumentů a úkonů přes datové schránky a související technické věci. Dále řeší autorizovanou konverzi dokumentů na žádost a z moci úřední."
+  },
+  "2026/223": {
+   "pridano": "2026-11-30T08:43:13.828Z",
+   "zneni": {
+    "0000-00-00": {
+     "soubory": [
+      "predpisy/2026-223/0000-00-00-1.json"
+     ],
+     "pocet": 4,
+     "stazeno": "2026-11-30T08:43:13.934Z"
+    }
+   },
+   "stitky": [],
+   "budouci": false,
+   "citace": "223/2026 Sb.",
+   "typ": "",
+   "nazev": "",
+   "datumVydani": "",
+   "vzdalenaZneni": [
+    "0000-00-00"
+   ],
+   "zkontrolovano": "2026-11-30T08:43:13.879Z"
   }
  },
  "skupiny": [
