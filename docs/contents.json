@@ -2,7 +2,7 @@
   "pages": [
     {
       "id": "index",
-      "title": "HomeP🖌️,",
+      "title": "HomePage",
       "file": "homepage.md",
       "type": "uvod"
     },
@@ -54,7 +54,8 @@
                 "klíčové pojmy",
                 "pro úřady",
                 "pro manažery",
-                "pro architekty"
+                "pro architekty",
+                "základní pilíře"
               ],
               "perex": "Co jsou to agendy, co řeší a kde je najdete?",
               "managed": true
@@ -77,7 +78,8 @@
                 "výměna údajů",
                 "pro úřady",
                 "pro architekty",
-                "pro ajťáky"
+                "pro ajťáky",
+                "základní pilíře"
               ]
             },
             {
@@ -91,7 +93,8 @@
                 "výměna údajů",
                 "pro úřady",
                 "pro architekty",
-                "pro správce"
+                "pro správce",
+                "základní pilíře"
               ],
               "children": [
                 {
@@ -109,7 +112,8 @@
                     "propojený datový fond",
                     "pro úřady",
                     "pro architekty",
-                    "pro správce"
+                    "pro správce",
+                    "základní pilíře"
                   ]
                 },
                 {
@@ -124,7 +128,8 @@
                     "výměna údajů",
                     "pro úřady",
                     "pro architekty",
-                    "pro správce"
+                    "pro správce",
+                    "základní pilíře"
                   ]
                 },
                 {
@@ -140,7 +145,8 @@
                     "isvs a ais",
                     "pro úřady",
                     "pro architekty",
-                    "pro správce"
+                    "pro správce",
+                    "základní pilíře"
                   ],
                   "perex": "Povinnost ohlašovatele agendy a správce AIS zpřístupnit údaje agendy ostatním přes propojený datový fond."
                 },
@@ -159,7 +165,8 @@
                     "pro architekty",
                     "pro správce",
                     "pro ajťáky",
-                    "pro dodavatele"
+                    "pro dodavatele",
+                    "základní pilíře"
                   ],
                   "perex": "Agendový informační systém, který poskytuje údaje své agendy přes propojený datový fond."
                 },
@@ -177,7 +184,8 @@
                     "pro architekty",
                     "pro správce",
                     "pro ajťáky",
-                    "pro dodavatele"
+                    "pro dodavatele",
+                    "základní pilíře"
                   ],
                   "perex": "Agendový informační systém, který odebírá údaje jiných agend přes propojený datový fond."
                 }
@@ -205,7 +213,8 @@
                     "eIDAS",
                     "eDoklady",
                     ".migrace z dokuwiki",
-                    "pro lidi"
+                    "pro lidi",
+                    "základní pilíře"
                   ]
                 },
                 {
@@ -217,7 +226,8 @@
                     "eIDAS",
                     "eDoklady",
                     ".migrace z dokuwiki",
-                    "pro úřady"
+                    "pro úřady",
+                    "základní pilíře"
                   ]
                 }
               ]
@@ -232,7 +242,8 @@
                 "časté omyly",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "základní pilíře"
               ]
             },
             {
@@ -246,7 +257,8 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro architekty",
-                "pro ajťáky"
+                "pro ajťáky",
+                "základní pilíře"
               ]
             },
             {
@@ -274,7 +286,8 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro manažery",
-                "pro lidi"
+                "pro lidi",
+                "základní pilíře"
               ]
             },
             {
@@ -284,7 +297,8 @@
               "tags": [
                 "základní pilíře",
                 "Oblast",
-                "Sekce"
+                "Sekce",
+                "role ve veřejné správě"
               ],
               "children": [
                 {
@@ -294,7 +308,9 @@
                   "tags": [
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro manažery"
+                    "pro manažery",
+                    "základní pilíře",
+                    "role ve veřejné správě"
                   ]
                 },
                 {
@@ -306,7 +322,9 @@
                     "znalosti EG",
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro architekty"
+                    "pro architekty",
+                    "základní pilíře",
+                    "role ve veřejné správě"
                   ]
                 },
                 {
@@ -321,12 +339,14 @@
                   "tags": [
                     "klíčové pojmy",
                     "pro úřady",
-                    "pro manažery"
+                    "pro manažery",
+                    "základní pilíře",
+                    "role ve veřejné správě"
                   ]
                 },
                 {
                   "id": "organ-verejne-moci",
-                  "title": "orgán veřejné moci",
+                  "title": "Orgán veřejné moci",
                   "file": "organ-verejne-moci.md",
                   "aliases": [
                     "ovm",
@@ -339,7 +359,8 @@
                     "klíčové pojmy",
                     "role ve veřejné správě",
                     "pro úřady",
-                    "pro manažery"
+                    "pro manažery",
+                    "základní pilíře"
                   ]
                 },
                 {
@@ -354,7 +375,9 @@
                     "znalosti EG",
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro manažery"
+                    "pro manažery",
+                    "základní pilíře",
+                    "role ve veřejné správě"
                   ]
                 },
                 {
@@ -366,7 +389,9 @@
                     "znalosti EG",
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro architekty"
+                    "pro architekty",
+                    "základní pilíře",
+                    "role ve veřejné správě"
                   ]
                 },
                 {
@@ -378,7 +403,9 @@
                     "znalosti EG",
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro architekty"
+                    "pro architekty",
+                    "základní pilíře",
+                    "role ve veřejné správě"
                   ]
                 },
                 {
@@ -390,7 +417,9 @@
                     "znalosti EG",
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro architekty"
+                    "pro architekty",
+                    "základní pilíře",
+                    "role ve veřejné správě"
                   ]
                 },
                 {
@@ -403,7 +432,9 @@
                     "důležité",
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro architekty"
+                    "pro architekty",
+                    "základní pilíře",
+                    "role ve veřejné správě"
                   ]
                 },
                 {
@@ -415,7 +446,9 @@
                     "znalosti EG",
                     "spisová služba",
                     ".migrace z dokuwiki",
-                    "pro úřady"
+                    "pro úřady",
+                    "základní pilíře",
+                    "role ve veřejné správě"
                   ]
                 },
                 {
@@ -429,7 +462,9 @@
                     "klíčové pojmy",
                     "pro architekty",
                     "pro ajťáky",
-                    "pro dodavatele"
+                    "pro dodavatele",
+                    "základní pilíře",
+                    "role ve veřejné správě"
                   ],
                   "perex": "Jedinečný identifikátor fyzické osoby v jedné agendě"
                 },
@@ -447,7 +482,9 @@
                     ".migrace z dokuwiki",
                     "pro architekty",
                     "pro ajťáky",
-                    "pro dodavatele"
+                    "pro dodavatele",
+                    "základní pilíře",
+                    "role ve veřejné správě"
                   ]
                 },
                 {
@@ -460,7 +497,9 @@
                     ".migrace z dokuwiki",
                     "pro úřady",
                     "pro architekty",
-                    "pro lidi"
+                    "pro lidi",
+                    "základní pilíře",
+                    "role ve veřejné správě"
                   ]
                 },
                 {
@@ -472,7 +511,9 @@
                     ".migrace z dokuwiki",
                     "pro úřady",
                     "pro architekty",
-                    "pro lidi"
+                    "pro lidi",
+                    "základní pilíře",
+                    "role ve veřejné správě"
                   ]
                 },
                 {
@@ -488,7 +529,9 @@
                     ".migrace z dokuwiki",
                     "pro architekty",
                     "pro ajťáky",
-                    "pro dodavatele"
+                    "pro dodavatele",
+                    "základní pilíře",
+                    "role ve veřejné správě"
                   ]
                 },
                 {
@@ -505,7 +548,10 @@
                     ".migrace z dokuwiki",
                     "pro úřady",
                     "pro architekty",
-                    "pro lidi"
+                    "pro lidi",
+                    "základní pilíře",
+                    "role ve veřejné správě",
+                    "eIDAS"
                   ],
                   "perex": "Proč je nesmysl elektronická identifikace právnické osoby a co to má znamenat"
                 }
@@ -521,7 +567,9 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro manažery",
-                "pro správce"
+                "pro správce",
+                "základní pilíře",
+                "Řízení a rozvoj IS"
               ]
             }
           ],
@@ -533,7 +581,8 @@
             "architektonické znalosti",
             "dopsat",
             "Edukace",
-            "Oblast"
+            "Oblast",
+            "základní pilíře"
           ],
           "hide_children": true,
           "sort_children": true
@@ -555,7 +604,8 @@
                 "klíčové pojmy",
                 "legislativa",
                 "pro úřady",
-                "pro architekty"
+                "pro architekty",
+                "základní pilíře"
               ]
             },
             {
@@ -579,7 +629,9 @@
                 "pro úřady",
                 "pro manažery",
                 "pro správce",
-                "pro ajťáky"
+                "pro ajťáky",
+                "legislativa",
+                "kybernetická bezpečnost"
               ]
             },
             {
@@ -591,7 +643,9 @@
                 "pro úřady",
                 "pro manažery",
                 "pro správce",
-                "pro ajťáky"
+                "pro ajťáky",
+                "legislativa",
+                "kybernetická bezpečnost"
               ]
             },
             {
@@ -601,7 +655,9 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "legislativa",
+                "Digitální služby"
               ]
             },
             {
@@ -611,7 +667,9 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "legislativa",
+                "Digitální služby"
               ]
             },
             {
@@ -657,7 +715,9 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro manažery",
-                "pro lidi"
+                "pro lidi",
+                "legislativa",
+                "Digitální služby"
               ]
             },
             {
@@ -674,7 +734,8 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro manažery",
-                "pro architekty"
+                "pro architekty",
+                "legislativa"
               ]
             },
             {
@@ -687,7 +748,10 @@
                 "strategie",
                 ".migrace z dokuwiki",
                 "pro manažery",
-                "pro architekty"
+                "pro architekty",
+                "legislativa",
+                "Informační koncepce",
+                "Řízení ICT"
               ]
             },
             {
@@ -700,7 +764,10 @@
                 "strategie",
                 ".migrace z dokuwiki",
                 "pro architekty",
-                "pro dodavatele"
+                "pro dodavatele",
+                "legislativa",
+                "Informační koncepce",
+                "Řízení ICT"
               ]
             },
             {
@@ -713,7 +780,10 @@
                 "strategie",
                 ".migrace z dokuwiki",
                 "pro manažery",
-                "pro architekty"
+                "pro architekty",
+                "legislativa",
+                "Informační koncepce",
+                "Řízení ICT"
               ]
             },
             {
@@ -726,11 +796,15 @@
                 "legislativa",
                 ".migrace z dokuwiki",
                 "pro manažery",
-                "pro správce"
+                "pro správce",
+                "Řízení a rozvoj IS"
               ]
             }
           ],
-          "type": "rozcestnik"
+          "type": "rozcestnik",
+          "tags": [
+            "legislativa"
+          ]
         },
         {
           "id": "oblast-informacni-systemy",
@@ -779,7 +853,9 @@
                     "základní pilíře",
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro lidi"
+                    "pro lidi",
+                    "isvs a ais",
+                    "Mandáty"
                   ],
                   "aliases": [
                     "REZA"
@@ -792,7 +868,8 @@
                   "tags": [
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro lidi"
+                    "pro lidi",
+                    "isvs a ais"
                   ]
                 },
                 {
@@ -805,7 +882,9 @@
                     "znalosti EG",
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro architekty"
+                    "pro architekty",
+                    "isvs a ais",
+                    "základní pilíře"
                   ],
                   "aliases": [
                     "ROB"
@@ -821,7 +900,9 @@
                     "znalosti EG",
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro architekty"
+                    "pro architekty",
+                    "isvs a ais",
+                    "základní pilíře"
                   ]
                 },
                 {
@@ -837,7 +918,9 @@
                     "znalosti EG",
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro architekty"
+                    "pro architekty",
+                    "isvs a ais",
+                    "základní pilíře"
                   ]
                 },
                 {
@@ -849,7 +932,9 @@
                     "znalosti EG",
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro architekty"
+                    "pro architekty",
+                    "isvs a ais",
+                    "základní pilíře"
                   ]
                 },
                 {
@@ -864,7 +949,9 @@
                     "klíčové pojmy",
                     "rámec pro AIS",
                     "pro úřady",
-                    "pro architekty"
+                    "pro architekty",
+                    "Mandáty",
+                    "základní pilíře"
                   ]
                 },
                 {
@@ -916,7 +1003,8 @@
                     ".migrace z dokuwiki",
                     "pro úřady",
                     "pro správce",
-                    "pro dodavatele"
+                    "pro dodavatele",
+                    "isvs a ais"
                   ]
                 },
                 {
@@ -929,7 +1017,9 @@
                   "tags": [
                     ".migrace z dokuwiki",
                     "pro architekty",
-                    "pro ajťáky"
+                    "pro ajťáky",
+                    "isvs a ais",
+                    "základní pilíře"
                   ]
                 },
                 {
@@ -942,9 +1032,13 @@
                   "tags": [
                     ".migrace z dokuwiki",
                     "pro správce",
-                    "pro architekty"
+                    "pro architekty",
+                    "isvs a ais"
                   ]
                 }
+              ],
+              "tags": [
+                "isvs a ais"
               ]
             },
             {
@@ -971,7 +1065,9 @@
                 "architektonické znalosti",
                 "pro architekty",
                 "pro ajťáky",
-                "pro dodavatele"
+                "pro dodavatele",
+                "propojený datový fond",
+                "integrace informačních systémů"
               ],
               "managed": true
             },
@@ -1007,7 +1103,7 @@
             },
             {
               "id": "vnejsi-integrace",
-              "title": "vnější integrace",
+              "title": "Vnější integrace",
               "file": "vnejsi-integrace.md",
               "tags": [
                 "Edukace",
@@ -1038,7 +1134,8 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro manažery",
-                "pro správce"
+                "pro správce",
+                "isvs a ais"
               ]
             },
             {
@@ -1050,7 +1147,8 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro manažery",
-                "pro správce"
+                "pro správce",
+                "isvs a ais"
               ]
             },
             {
@@ -1060,7 +1158,8 @@
               "tags": [
                 "znalosti EG",
                 ".migrace z dokuwiki",
-                "pro architekty"
+                "pro architekty",
+                "isvs a ais"
               ]
             },
             {
@@ -1073,7 +1172,9 @@
                 "znalosti EG",
                 ".migrace z dokuwiki",
                 "pro manažery",
-                "pro správce"
+                "pro správce",
+                "isvs a ais",
+                "Řízení a rozvoj IS"
               ]
             },
             {
@@ -1085,7 +1186,9 @@
                 "důležité",
                 ".migrace z dokuwiki",
                 "pro správce",
-                "pro dodavatele"
+                "pro dodavatele",
+                "isvs a ais",
+                "Řízení a rozvoj IS"
               ]
             },
             {
@@ -1103,7 +1206,8 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro manažery",
-                "pro správce"
+                "pro správce",
+                "isvs a ais"
               ]
             },
             {
@@ -1116,7 +1220,8 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro manažery",
-                "pro správce"
+                "pro správce",
+                "isvs a ais"
               ]
             },
             {
@@ -1126,7 +1231,10 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro architekty",
-                "pro dodavatele"
+                "pro dodavatele",
+                "isvs a ais",
+                "propojený datový fond",
+                "typizovaný ais"
               ]
             },
             {
@@ -1140,7 +1248,10 @@
                 "Výměna dat ve veřejné správě",
                 ".migrace z dokuwiki",
                 "pro architekty",
-                "pro dodavatele"
+                "pro dodavatele",
+                "isvs a ais",
+                "propojený datový fond",
+                "typizovaný ais"
               ]
             },
             {
@@ -1153,7 +1264,9 @@
                 "Výměna dat ve veřejné správě",
                 ".migrace z dokuwiki",
                 "pro architekty",
-                "pro ajťáky"
+                "pro ajťáky",
+                "isvs a ais",
+                "integrace informačních systémů"
               ],
               "perex": "SPOI nebo-li Single point of integration"
             },
@@ -1169,7 +1282,9 @@
                 "Výměna dat ve veřejné správě",
                 ".migrace z dokuwiki",
                 "pro architekty",
-                "pro ajťáky"
+                "pro ajťáky",
+                "isvs a ais",
+                "integrace informačních systémů"
               ],
               "perex": "Co vše řeší integrační platforma a proč je důležitá"
             },
@@ -1184,7 +1299,8 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro manažery",
-                "pro správce"
+                "pro správce",
+                "isvs a ais"
               ]
             },
             {
@@ -1198,7 +1314,8 @@
                 ".migrace z dokuwiki",
                 "pro manažery",
                 "pro správce",
-                "pro ajťáky"
+                "pro ajťáky",
+                "isvs a ais"
               ]
             },
             {
@@ -1211,7 +1328,8 @@
                 "znalosti EG",
                 ".migrace z dokuwiki",
                 "pro manažery",
-                "pro správce"
+                "pro správce",
+                "isvs a ais"
               ]
             },
             {
@@ -1226,7 +1344,8 @@
                 ".migrace z dokuwiki",
                 "pro správce",
                 "pro ajťáky",
-                "pro dodavatele"
+                "pro dodavatele",
+                "isvs a ais"
               ]
             },
             {
@@ -1239,7 +1358,8 @@
                 ".migrace z dokuwiki",
                 "pro manažery",
                 "pro správce",
-                "pro architekty"
+                "pro architekty",
+                "isvs a ais"
               ]
             },
             {
@@ -1251,7 +1371,8 @@
                 "klíčové pojmy",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro ajťáky"
+                "pro ajťáky",
+                "isvs a ais"
               ]
             },
             {
@@ -1267,7 +1388,8 @@
                 ".migrace z dokuwiki",
                 "pro manažery",
                 "pro správce",
-                "pro architekty"
+                "pro architekty",
+                "isvs a ais"
               ],
               "perex": "Čemu se neformálně říká kolaudační stanovisko k určenému informačnímu systému a proč je potřeba"
             },
@@ -1284,7 +1406,8 @@
                 ".migrace z dokuwiki",
                 "pro manažery",
                 "pro správce",
-                "pro architekty"
+                "pro architekty",
+                "isvs a ais"
               ],
               "perex": "Kdo a kdy a jak musí v rámci řízení rozvoje ISVS žádat o jaká stanoviska Odbor hlavního architekta"
             },
@@ -1297,7 +1420,8 @@
                 "dokumenty",
                 ".migrace z dokuwiki",
                 "pro manažery",
-                "pro správce"
+                "pro správce",
+                "isvs a ais"
               ]
             },
             {
@@ -1310,7 +1434,8 @@
                 "důležité",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "isvs a ais"
               ]
             },
             {
@@ -1320,7 +1445,9 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro architekty",
-                "pro dodavatele"
+                "pro dodavatele",
+                "isvs a ais",
+                "typizovaný ais"
               ]
             },
             {
@@ -1329,7 +1456,8 @@
               "file": "seznam-aplikacni-oblasti.md",
               "tags": [
                 ".migrace z dokuwiki",
-                "pro architekty"
+                "pro architekty",
+                "isvs a ais"
               ]
             },
             {
@@ -1341,7 +1469,9 @@
                 "data",
                 ".migrace z dokuwiki",
                 "pro správce",
-                "pro architekty"
+                "pro architekty",
+                "isvs a ais",
+                "Řízení a rozvoj IS"
               ]
             },
             {
@@ -1353,7 +1483,9 @@
                 "data",
                 ".migrace z dokuwiki",
                 "pro správce",
-                "pro architekty"
+                "pro architekty",
+                "isvs a ais",
+                "Řízení a rozvoj IS"
               ]
             }
           ],
@@ -1372,7 +1504,8 @@
               "file": "procesy-spisove-sluzby.md",
               "tags": [
                 "spisová služba",
-                "pro úřady"
+                "pro úřady",
+                "dokumenty"
               ]
             },
             {
@@ -1382,7 +1515,8 @@
               "tags": [
                 "spisová služba",
                 "legislativa",
-                "pro úřady"
+                "pro úřady",
+                "dokumenty"
               ]
             },
             {
@@ -1395,7 +1529,8 @@
                 "dokumenty",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro lidi"
+                "pro lidi",
+                "spisová služba"
               ],
               "perex": "Datové schránky se využívají dvěma způsoby. Pro veřejnoprávní a soukromoprávní zasílání zpráv."
             },
@@ -1405,7 +1540,9 @@
               "file": "jmenny-rejstrik.md",
               "tags": [
                 ".migrace z dokuwiki",
-                "pro úřady"
+                "pro úřady",
+                "spisová služba",
+                "dokumenty"
               ]
             },
             {
@@ -1416,7 +1553,8 @@
                 "spisová služba",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "dokumenty"
               ]
             },
             {
@@ -1427,7 +1565,8 @@
                 "spisová služba",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro dodavatele"
+                "pro dodavatele",
+                "dokumenty"
               ],
               "perex": "Jaké jsou základní objekty a entity spisové služby"
             },
@@ -1442,7 +1581,8 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro správce",
-                "pro dodavatele"
+                "pro dodavatele",
+                "dokumenty"
               ]
             },
             {
@@ -1455,7 +1595,8 @@
                 "spisová služba",
                 ".migrace z dokuwiki",
                 "pro správce",
-                "pro dodavatele"
+                "pro dodavatele",
+                "dokumenty"
               ]
             },
             {
@@ -1468,7 +1609,10 @@
                 "znalosti EG",
                 ".migrace z dokuwiki",
                 "pro správce",
-                "pro dodavatele"
+                "pro dodavatele",
+                "spisová služba",
+                "dokumenty",
+                "Řízení a rozvoj IS"
               ]
             },
             {
@@ -1480,7 +1624,8 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro správce",
-                "pro dodavatele"
+                "pro dodavatele",
+                "dokumenty"
               ]
             },
             {
@@ -1490,7 +1635,8 @@
               "tags": [
                 "spisová služba",
                 ".migrace z dokuwiki",
-                "pro úřady"
+                "pro úřady",
+                "dokumenty"
               ]
             },
             {
@@ -1498,7 +1644,9 @@
               "title": "Popis procesů spisové služby (vkládaná část)",
               "file": "include-popis-procesu-spisove-sluzby.md",
               "tags": [
-                ".migrace z dokuwiki"
+                ".migrace z dokuwiki",
+                "spisová služba",
+                "dokumenty"
               ],
               "hidden": true
             },
@@ -1510,7 +1658,8 @@
                 "spisová služba",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "dokumenty"
               ],
               "perex": "Tato kapitola obsahuje pomeřně podrobný rámec legislativy pro spisovou službu a jeho vysvětlení v kontextu potřeb původce."
             },
@@ -1522,7 +1671,8 @@
                 "spisová služba",
                 "Klíčová EG legislativa",
                 ".migrace z dokuwiki",
-                "pro úřady"
+                "pro úřady",
+                "dokumenty"
               ],
               "perex": "Svatá trojice, zákon, vyhláška a standard"
             },
@@ -1534,7 +1684,8 @@
                 "spisová služba",
                 "Klíčová EG legislativa",
                 ".migrace z dokuwiki",
-                "pro úřady"
+                "pro úřady",
+                "dokumenty"
               ],
               "perex": "Podrobnější popis zákona ke spisové službě"
             },
@@ -1546,7 +1697,8 @@
                 "spisová služba",
                 "Klíčová EG legislativa",
                 ".migrace z dokuwiki",
-                "pro úřady"
+                "pro úřady",
+                "dokumenty"
               ],
               "perex": "Podrobnější popis procesní vyhlášky ke spisové službě"
             },
@@ -1558,7 +1710,8 @@
                 "spisová služba",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "dokumenty"
               ]
             },
             {
@@ -1567,7 +1720,9 @@
               "file": "skartacni-rizeni.md",
               "tags": [
                 ".migrace z dokuwiki",
-                "pro úřady"
+                "pro úřady",
+                "spisová služba",
+                "dokumenty"
               ]
             },
             {
@@ -1579,7 +1734,8 @@
                 "spisová služba",
                 "Záludnosti EG",
                 ".migrace z dokuwiki",
-                "pro úřady"
+                "pro úřady",
+                "dokumenty"
               ]
             },
             {
@@ -1617,7 +1773,9 @@
               "file": "bezpecnostni-klasifikace-dokumentu.md",
               "tags": [
                 ".migrace z dokuwiki",
-                "pro úřady"
+                "pro úřady",
+                "spisová služba",
+                "dokumenty"
               ]
             },
             {
@@ -1627,7 +1785,9 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro architekty"
+                "pro architekty",
+                "spisová služba",
+                "dokumenty"
               ]
             },
             {
@@ -1637,7 +1797,10 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro architekty"
+                "pro architekty",
+                "spisová služba",
+                "dokumenty",
+                "propojený datový fond"
               ]
             },
             {
@@ -1647,7 +1810,10 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro architekty"
+                "pro architekty",
+                "spisová služba",
+                "dokumenty",
+                "propojený datový fond"
               ]
             },
             {
@@ -1658,7 +1824,9 @@
                 "znalosti EG",
                 ".migrace z dokuwiki",
                 "pro manažery",
-                "pro architekty"
+                "pro architekty",
+                "spisová služba",
+                "dokumenty"
               ],
               "perex": "Rozdělení procesů do určitých logických skupin dle výkonu a rozsahu povinností"
             },
@@ -1668,7 +1836,9 @@
               "file": "poradna-essl-konflikt-skartacnich-rezimu.md",
               "tags": [
                 ".migrace z dokuwiki",
-                "pro úřady"
+                "pro úřady",
+                "spisová služba",
+                "dokumenty"
               ]
             },
             {
@@ -1678,7 +1848,8 @@
               "tags": [
                 "spisová služba",
                 ".migrace z dokuwiki",
-                "pro úřady"
+                "pro úřady",
+                "dokumenty"
               ],
               "perex": "Doporučení knih ke spisové službě. Pozor ale na aktuálnost vzhledem ke změnám legislativy."
             },
@@ -1688,7 +1859,9 @@
               "file": "odkazy-zdroje-informaci-ssl.md",
               "tags": [
                 ".migrace z dokuwiki",
-                "pro úřady"
+                "pro úřady",
+                "spisová služba",
+                "dokumenty"
               ]
             },
             {
@@ -1698,7 +1871,9 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "spisová služba",
+                "dokumenty"
               ]
             },
             {
@@ -1706,7 +1881,9 @@
               "title": "Metodika pro školy: O spisové službě obecně",
               "file": "cast-o-spisove-sluzbe-obecne.md",
               "tags": [
-                ".migrace z dokuwiki"
+                ".migrace z dokuwiki",
+                "spisová služba",
+                "dokumenty"
               ],
               "hidden": true
             },
@@ -1729,7 +1906,9 @@
               "file": "povinne-predavane-archivalie-skoly.md",
               "tags": [
                 ".migrace z dokuwiki",
-                "pro úřady"
+                "pro úřady",
+                "spisová služba",
+                "dokumenty"
               ]
             },
             {
@@ -1739,7 +1918,8 @@
               "tags": [
                 "spisová služba",
                 ".migrace z dokuwiki",
-                "pro úřady"
+                "pro úřady",
+                "dokumenty"
               ]
             },
             {
@@ -1752,7 +1932,8 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro správce",
-                "pro dodavatele"
+                "pro dodavatele",
+                "dokumenty"
               ],
               "perex": "\"Ministerstvo vnitra zpracovalo rozbor a přehled změn legislativy ke spisové službě a to zejména novelizace vyhlášky o podrobnostech výkonu spisové služby a národního standardu pro elektronické systémy spisové služby.\""
             },
@@ -1762,7 +1943,9 @@
               "file": "popis-interni-sdeleni.md",
               "tags": [
                 ".migrace z dokuwiki",
-                "pro úřady"
+                "pro úřady",
+                "spisová služba",
+                "dokumenty"
               ]
             },
             {
@@ -1772,7 +1955,9 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro správce",
-                "pro dodavatele"
+                "pro dodavatele",
+                "spisová služba",
+                "dokumenty"
               ]
             },
             {
@@ -1782,7 +1967,9 @@
               "tags": [
                 "tip eg",
                 ".migrace z dokuwiki",
-                "pro úřady"
+                "pro úřady",
+                "spisová služba",
+                "dokumenty"
               ]
             }
           ],
@@ -1790,7 +1977,8 @@
             "dopsat",
             "Oblast",
             "rozpracované",
-            "spisová služba"
+            "spisová služba",
+            "dokumenty"
           ],
           "hide_children": true,
           "sort_children": true
@@ -1811,7 +1999,8 @@
                 "propojený datový fond",
                 "výměna údajů",
                 "pro úřady",
-                "pro architekty"
+                "pro architekty",
+                "data"
               ]
             },
             {
@@ -1822,7 +2011,9 @@
                 "klíčové pojmy",
                 "výměna údajů",
                 "pro úřady",
-                "pro architekty"
+                "pro architekty",
+                "data",
+                "propojený datový fond"
               ]
             },
             {
@@ -1835,7 +2026,9 @@
                 "Znalostní architektura",
                 "Modelování dat",
                 ".migrace z dokuwiki",
-                "pro architekty"
+                "pro architekty",
+                "data",
+                "propojený datový fond"
               ]
             },
             {
@@ -1847,7 +2040,9 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro architekty",
-                "pro ajťáky"
+                "pro ajťáky",
+                "data",
+                "propojený datový fond"
               ]
             },
             {
@@ -1856,7 +2051,10 @@
               "file": "zaklady-semantickych-slovniku.md",
               "tags": [
                 ".migrace z dokuwiki",
-                "pro architekty"
+                "pro architekty",
+                "data",
+                "propojený datový fond",
+                "Konceptuální modelování"
               ]
             },
             {
@@ -1865,7 +2063,10 @@
               "file": "zaklady-konceptualnich-modelu.md",
               "tags": [
                 ".migrace z dokuwiki",
-                "pro architekty"
+                "pro architekty",
+                "data",
+                "propojený datový fond",
+                "Konceptuální modelování"
               ]
             },
             {
@@ -1875,7 +2076,9 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro architekty"
+                "pro architekty",
+                "data",
+                "propojený datový fond"
               ]
             },
             {
@@ -1885,7 +2088,9 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro architekty",
-                "pro ajťáky"
+                "pro ajťáky",
+                "data",
+                "propojený datový fond"
               ]
             },
             {
@@ -1894,7 +2099,10 @@
               "file": "zaklady-glosaru.md",
               "tags": [
                 ".migrace z dokuwiki",
-                "pro architekty"
+                "pro architekty",
+                "data",
+                "propojený datový fond",
+                "Konceptuální modelování"
               ]
             },
             {
@@ -1905,7 +2113,10 @@
                 "znalosti EG",
                 "KDM",
                 ".migrace z dokuwiki",
-                "pro architekty"
+                "pro architekty",
+                "data",
+                "propojený datový fond",
+                "Konceptuální modelování"
               ]
             },
             {
@@ -1915,7 +2126,9 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro manažery",
-                "pro architekty"
+                "pro architekty",
+                "data",
+                "propojený datový fond"
               ]
             },
             {
@@ -1925,14 +2138,18 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "data",
+                "propojený datový fond"
               ]
             }
           ],
           "type": "rozcestnik",
           "tags": [
             "dopsat",
-            "Oblast"
+            "Oblast",
+            "data",
+            "propojený datový fond"
           ]
         },
         {
@@ -1980,7 +2197,9 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro manažery",
-                "pro architekty"
+                "pro architekty",
+                "strategie",
+                "architektonické znalosti"
               ]
             },
             {
@@ -1992,7 +2211,9 @@
                 "znalosti EG",
                 ".migrace z dokuwiki",
                 "pro architekty",
-                "pro dodavatele"
+                "pro dodavatele",
+                "strategie",
+                "architektonické znalosti"
               ]
             },
             {
@@ -2004,7 +2225,9 @@
                 "znalosti EG",
                 ".migrace z dokuwiki",
                 "pro manažery",
-                "pro architekty"
+                "pro architekty",
+                "strategie",
+                "Řízení ICT"
               ]
             },
             {
@@ -2017,7 +2240,9 @@
                 "důležité",
                 ".migrace z dokuwiki",
                 "pro manažery",
-                "pro architekty"
+                "pro architekty",
+                "strategie",
+                "architektonické znalosti"
               ]
             },
             {
@@ -2032,7 +2257,9 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro manažery",
-                "pro architekty"
+                "pro architekty",
+                "strategie",
+                "Informační koncepce"
               ]
             },
             {
@@ -2043,7 +2270,9 @@
                 "znalosti EG",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "strategie",
+                "Informační koncepce"
               ]
             },
             {
@@ -2054,7 +2283,9 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro manažery",
-                "pro architekty"
+                "pro architekty",
+                "strategie",
+                "Informační koncepce"
               ]
             },
             {
@@ -2065,7 +2296,9 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro manažery",
-                "pro architekty"
+                "pro architekty",
+                "strategie",
+                "Informační koncepce"
               ]
             },
             {
@@ -2075,7 +2308,9 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro manažery",
-                "pro architekty"
+                "pro architekty",
+                "strategie",
+                "Informační koncepce"
               ]
             },
             {
@@ -2086,7 +2321,9 @@
                 "tip eg",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "strategie",
+                "Informační koncepce"
               ]
             },
             {
@@ -2097,7 +2334,8 @@
                 "tip eg",
                 ".migrace z dokuwiki",
                 "pro manažery",
-                "pro architekty"
+                "pro architekty",
+                "strategie"
               ]
             },
             {
@@ -2108,7 +2346,9 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro manažery",
-                "pro správce"
+                "pro správce",
+                "strategie",
+                "Informační koncepce"
               ]
             },
             {
@@ -2119,7 +2359,9 @@
                 "číselník",
                 "data",
                 ".migrace z dokuwiki",
-                "pro architekty"
+                "pro architekty",
+                "strategie",
+                "Informační koncepce"
               ]
             },
             {
@@ -2129,7 +2371,9 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro architekty",
-                "pro ajťáky"
+                "pro ajťáky",
+                "strategie",
+                "Informační koncepce"
               ]
             },
             {
@@ -2140,7 +2384,8 @@
                 "znalosti EG",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "strategie"
               ]
             },
             {
@@ -2150,7 +2395,8 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "strategie"
               ],
               "perex": "Vzor tabulky do IK a znalostí o ICT v obecním úřadu"
             },
@@ -2165,9 +2411,13 @@
                 "metodiky",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "strategie"
               ]
             }
+          ],
+          "tags": [
+            "strategie"
           ]
         },
         {
@@ -2183,7 +2433,8 @@
                 "klíčové pojmy",
                 "znalosti EG",
                 ".migrace z dokuwiki",
-                "pro architekty"
+                "pro architekty",
+                "architektonické znalosti"
               ]
             },
             {
@@ -2194,7 +2445,8 @@
                 "klíčové pojmy",
                 ".migrace z dokuwiki",
                 "pro architekty",
-                "pro manažery"
+                "pro manažery",
+                "architektonické znalosti"
               ]
             },
             {
@@ -2203,7 +2455,8 @@
               "file": "klicove-oblasti-architektury.md",
               "tags": [
                 ".migrace z dokuwiki",
-                "pro architekty"
+                "pro architekty",
+                "architektonické znalosti"
               ]
             },
             {
@@ -2212,7 +2465,8 @@
               "file": "zaneseni-prvku-zaeg-do-archimate.md",
               "tags": [
                 ".migrace z dokuwiki",
-                "pro architekty"
+                "pro architekty",
+                "architektonické znalosti"
               ]
             },
             {
@@ -2225,7 +2479,8 @@
                 "Využívání architektury",
                 "Znalostní architektura",
                 ".migrace z dokuwiki",
-                "pro architekty"
+                "pro architekty",
+                "architektonické znalosti"
               ]
             },
             {
@@ -2234,7 +2489,8 @@
               "file": "kupa.md",
               "tags": [
                 ".migrace z dokuwiki",
-                "pro architekty"
+                "pro architekty",
+                "architektonické znalosti"
               ]
             },
             {
@@ -2245,7 +2501,9 @@
                 ".migrace z dokuwiki",
                 "pro architekty",
                 "pro ajťáky",
-                "pro dodavatele"
+                "pro dodavatele",
+                "architektonické znalosti",
+                "dokumenty"
               ]
             },
             {
@@ -2257,7 +2515,8 @@
                 ".migrace z dokuwiki",
                 "pro architekty",
                 "pro ajťáky",
-                "pro dodavatele"
+                "pro dodavatele",
+                "architektonické znalosti"
               ]
             },
             {
@@ -2268,9 +2527,13 @@
                 ".migrace z dokuwiki",
                 "pro architekty",
                 "pro ajťáky",
-                "pro dodavatele"
+                "pro dodavatele",
+                "architektonické znalosti"
               ]
             }
+          ],
+          "tags": [
+            "architektonické znalosti"
           ]
         },
         {
@@ -2292,7 +2555,8 @@
                 "důležité",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro lidi"
+                "pro lidi",
+                "Mandáty"
               ]
             },
             {
@@ -2301,7 +2565,8 @@
               "file": "sablona-opravneni.md",
               "tags": [
                 ".migrace z dokuwiki",
-                "pro úřady"
+                "pro úřady",
+                "Mandáty"
               ]
             },
             {
@@ -2313,7 +2578,8 @@
                 "důležité",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro lidi"
+                "pro lidi",
+                "Mandáty"
               ]
             },
             {
@@ -2324,7 +2590,10 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro architekty",
-                "pro ajťáky"
+                "pro ajťáky",
+                "Mandáty",
+                "propojený datový fond",
+                "základní pilíře"
               ]
             },
             {
@@ -2333,7 +2602,9 @@
               "file": "overovani-role-a-opravneni-nahlizenim-do-registru-zastupovani.md",
               "tags": [
                 ".migrace z dokuwiki",
-                "pro úřady"
+                "pro úřady",
+                "Mandáty",
+                "základní pilíře"
               ]
             },
             {
@@ -2344,7 +2615,8 @@
                 "znalosti EG",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro architekty"
+                "pro architekty",
+                "Mandáty"
               ]
             },
             {
@@ -2355,7 +2627,8 @@
                 "znalosti EG",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro architekty"
+                "pro architekty",
+                "Mandáty"
               ]
             },
             {
@@ -2367,7 +2640,8 @@
                 "znalosti EG",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro lidi"
+                "pro lidi",
+                "Mandáty"
               ]
             },
             {
@@ -2377,7 +2651,8 @@
               "tags": [
                 "znalosti EG",
                 ".migrace z dokuwiki",
-                "pro úřady"
+                "pro úřady",
+                "Mandáty"
               ]
             },
             {
@@ -2409,10 +2684,14 @@
                 "Co je nutné zajistit u OVM",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro lidi"
+                "pro lidi",
+                "Mandáty"
               ],
               "perex": "Pro výkon veřejné správy musí agendový IS umět pracovat s oprávněními nebo-li mandát"
             }
+          ],
+          "tags": [
+            "Mandáty"
           ]
         },
         {
@@ -2428,7 +2707,9 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro manažery",
-                "pro správce"
+                "pro správce",
+                "isvs a ais",
+                "role ve veřejné správě"
               ]
             },
             {
@@ -2442,7 +2723,9 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro manažery",
-                "pro správce"
+                "pro správce",
+                "isvs a ais",
+                "role ve veřejné správě"
               ]
             },
             {
@@ -2454,7 +2737,8 @@
                 "isvs a ais",
                 ".rámec generický ais",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "role ve veřejné správě"
               ]
             },
             {
@@ -2468,7 +2752,8 @@
                 "Řízení a rozvoj IS",
                 "pro úřady",
                 "pro manažery",
-                "pro správce"
+                "pro správce",
+                "role ve veřejné správě"
               ]
             },
             {
@@ -2482,7 +2767,8 @@
                 "Řízení a rozvoj IS",
                 "pro manažery",
                 "pro správce",
-                "pro ajťáky"
+                "pro ajťáky",
+                "role ve veřejné správě"
               ]
             },
             {
@@ -2493,7 +2779,10 @@
                 "znalosti EG",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "isvs a ais",
+                "role ve veřejné správě",
+                "typizovaný ais"
               ]
             },
             {
@@ -2506,7 +2795,9 @@
                 "znalosti EG",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "isvs a ais",
+                "role ve veřejné správě"
               ]
             },
             {
@@ -2515,7 +2806,9 @@
               "file": "tabulka-it-povolani-platove-tridy-prace.md",
               "tags": [
                 ".migrace z dokuwiki",
-                "pro manažery"
+                "pro manažery",
+                "isvs a ais",
+                "role ve veřejné správě"
               ]
             },
             {
@@ -2526,9 +2819,15 @@
                 "nástroje",
                 "znalosti EG",
                 ".migrace z dokuwiki",
-                "pro manažery"
+                "pro manažery",
+                "isvs a ais",
+                "role ve veřejné správě"
               ]
             }
+          ],
+          "tags": [
+            "isvs a ais",
+            "role ve veřejné správě"
           ]
         },
         {
@@ -2606,7 +2905,8 @@
                 "důležité",
                 "znalosti EG",
                 ".migrace z dokuwiki",
-                "pro úřady"
+                "pro úřady",
+                "Elektronický podpis"
               ],
               "perex": "Popis podpisů, které jsou důvěryhodné podle nařízení eIDAS a zákona"
             },
@@ -2621,7 +2921,9 @@
                 "Záludnosti EG",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro ajťáky"
+                "pro ajťáky",
+                "Elektronický podpis",
+                "eIDAS"
               ],
               "perex": "Co to znamená kvalifikovaný elektronický podpis a kdy je skutečně kvalifikovaný a jaké jsou vlastně validační prvky s nejvyšší úrovní důvěry"
             },
@@ -2655,6 +2957,9 @@
                 "pro ajťáky"
               ]
             }
+          ],
+          "tags": [
+            "Elektronický podpis"
           ]
         },
         {
@@ -2669,7 +2974,9 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "Povinnosti úřadů",
+                "Informační koncepce"
               ]
             },
             {
@@ -2679,7 +2986,9 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "Povinnosti úřadů",
+                "Informační koncepce"
               ]
             },
             {
@@ -2689,7 +2998,10 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "Povinnosti úřadů",
+                "Informační koncepce",
+                "Řízení ICT"
               ]
             },
             {
@@ -2700,7 +3012,10 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro manažery",
-                "pro architekty"
+                "pro architekty",
+                "Povinnosti úřadů",
+                "Informační koncepce",
+                "Řízení ICT"
               ]
             },
             {
@@ -2710,7 +3025,9 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro architekty"
+                "pro architekty",
+                "Povinnosti úřadů",
+                "propojený datový fond"
               ]
             },
             {
@@ -2720,7 +3037,10 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "Povinnosti úřadů",
+                "propojený datový fond",
+                "dokumenty"
               ]
             },
             {
@@ -2751,13 +3071,15 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro architekty",
-                "pro ajťáky"
+                "pro ajťáky",
+                "Povinnosti úřadů"
               ]
             }
           ],
           "tags": [
             "pro úřady",
-            "pro manažery"
+            "pro manažery",
+            "Povinnosti úřadů"
           ]
         },
         {
@@ -2772,7 +3094,8 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro lidi"
+                "pro lidi",
+                "Digitální služby"
               ],
               "children": [
                 {
@@ -2782,7 +3105,8 @@
                   "tags": [
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro lidi"
+                    "pro lidi",
+                    "Digitální služby"
                   ]
                 },
                 {
@@ -2792,7 +3116,8 @@
                   "tags": [
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro lidi"
+                    "pro lidi",
+                    "Digitální služby"
                   ]
                 },
                 {
@@ -2802,7 +3127,10 @@
                   "tags": [
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro lidi"
+                    "pro lidi",
+                    "Digitální služby",
+                    "eIDAS",
+                    "Elektronická identifikace"
                   ]
                 },
                 {
@@ -2812,7 +3140,8 @@
                   "tags": [
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro lidi"
+                    "pro lidi",
+                    "Digitální služby"
                   ]
                 },
                 {
@@ -2822,7 +3151,9 @@
                   "tags": [
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro lidi"
+                    "pro lidi",
+                    "Digitální služby",
+                    "Elektronický podpis"
                   ]
                 },
                 {
@@ -2832,7 +3163,8 @@
                   "tags": [
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro lidi"
+                    "pro lidi",
+                    "Digitální služby"
                   ]
                 },
                 {
@@ -2842,7 +3174,8 @@
                   "tags": [
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro lidi"
+                    "pro lidi",
+                    "Digitální služby"
                   ]
                 },
                 {
@@ -2853,7 +3186,8 @@
                     ".migrace z dokuwiki",
                     "pro úřady",
                     "pro dodavatele",
-                    "pro lidi"
+                    "pro lidi",
+                    "Digitální služby"
                   ]
                 },
                 {
@@ -2863,7 +3197,8 @@
                   "tags": [
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro lidi"
+                    "pro lidi",
+                    "Digitální služby"
                   ]
                 },
                 {
@@ -2873,7 +3208,9 @@
                   "tags": [
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro lidi"
+                    "pro lidi",
+                    "Digitální služby",
+                    "propojený datový fond"
                   ]
                 },
                 {
@@ -2883,7 +3220,9 @@
                   "tags": [
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro lidi"
+                    "pro lidi",
+                    "Digitální služby",
+                    "propojený datový fond"
                   ]
                 },
                 {
@@ -2893,7 +3232,8 @@
                   "tags": [
                     ".migrace z dokuwiki",
                     "pro úřady",
-                    "pro lidi"
+                    "pro lidi",
+                    "Digitální služby"
                   ]
                 }
               ]
@@ -2913,7 +3253,8 @@
           ],
           "tags": [
             "pro úřady",
-            "pro manažery"
+            "pro manažery",
+            "Digitální služby"
           ]
         },
         {
@@ -2932,7 +3273,10 @@
                 ".rámec generický ais",
                 "pro architekty",
                 "pro správce",
-                "pro dodavatele"
+                "pro dodavatele",
+                "isvs a ais",
+                "Řízení a rozvoj IS",
+                "propojený datový fond"
               ]
             },
             {
@@ -2944,7 +3288,8 @@
                 "isvs a ais",
                 "pro architekty",
                 "pro správce",
-                "pro ajťáky"
+                "pro ajťáky",
+                "Řízení a rozvoj IS"
               ],
               "managed": true,
               "perex": "Každý úřad musí mít dle platné legislativy a rámců některá společná řešení. Jaká a proč a podle čeho?"
@@ -2959,7 +3304,9 @@
                 "znalosti EG",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery"
+                "pro manažery",
+                "isvs a ais",
+                "Řízení a rozvoj IS"
               ]
             },
             {
@@ -2988,7 +3335,10 @@
                 ".rámec generický ais",
                 "pro architekty",
                 "pro správce",
-                "pro dodavatele"
+                "pro dodavatele",
+                "isvs a ais",
+                "Řízení a rozvoj IS",
+                "propojený datový fond"
               ]
             },
             {
@@ -3001,7 +3351,10 @@
                 ".migrace z dokuwiki",
                 "pro manažery",
                 "pro správce",
-                "pro dodavatele"
+                "pro dodavatele",
+                "isvs a ais",
+                "Řízení a rozvoj IS",
+                "Požadavky veřejných zakázek"
               ]
             },
             {
@@ -3015,7 +3368,10 @@
                 "klíčové pojmy",
                 ".migrace z dokuwiki",
                 "pro manažery",
-                "pro dodavatele"
+                "pro dodavatele",
+                "isvs a ais",
+                "Řízení a rozvoj IS",
+                "Požadavky veřejných zakázek"
               ]
             },
             {
@@ -3031,7 +3387,10 @@
                 "znalosti EG",
                 ".migrace z dokuwiki",
                 "pro manažery",
-                "pro dodavatele"
+                "pro dodavatele",
+                "isvs a ais",
+                "Řízení a rozvoj IS",
+                "Požadavky veřejných zakázek"
               ]
             },
             {
@@ -3043,7 +3402,9 @@
                 "Požadavky veřejných zakázek",
                 ".migrace z dokuwiki",
                 "pro správce",
-                "pro dodavatele"
+                "pro dodavatele",
+                "isvs a ais",
+                "Řízení a rozvoj IS"
               ],
               "perex": "Sada původních vzorových požadavků na webové stránky z roku 2021"
             },
@@ -3056,7 +3417,9 @@
                 "znalosti EG",
                 ".migrace z dokuwiki",
                 "pro manažery",
-                "pro správce"
+                "pro správce",
+                "isvs a ais",
+                "Řízení a rozvoj IS"
               ]
             },
             {
@@ -3067,7 +3430,9 @@
                 "znalosti EG",
                 ".migrace z dokuwiki",
                 "pro manažery",
-                "pro správce"
+                "pro správce",
+                "isvs a ais",
+                "Řízení a rozvoj IS"
               ]
             },
             {
@@ -3079,7 +3444,9 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro manažery",
-                "pro správce"
+                "pro správce",
+                "isvs a ais",
+                "Řízení a rozvoj IS"
               ]
             },
             {
@@ -3092,7 +3459,9 @@
                 "z archi gov cz",
                 ".migrace z dokuwiki",
                 "pro manažery",
-                "pro správce"
+                "pro správce",
+                "isvs a ais",
+                "Řízení a rozvoj IS"
               ]
             },
             {
@@ -3103,7 +3472,10 @@
                 ".migrace z dokuwiki",
                 "pro manažery",
                 "pro architekty",
-                "pro správce"
+                "pro správce",
+                "isvs a ais",
+                "Řízení a rozvoj IS",
+                "Úřady a OHA"
               ]
             }
           ],
@@ -3132,7 +3504,9 @@
           "tags": [
             "Řízení a rozvoj IS",
             "pro správce",
-            "pro ajťáky"
+            "pro ajťáky",
+            "isvs a ais",
+            "Digitální služby"
           ],
           "children": [
             {
@@ -3144,7 +3518,10 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro manažery",
-                "pro správce"
+                "pro správce",
+                "isvs a ais",
+                "Řízení a rozvoj IS",
+                "Digitální služby"
               ],
               "perex": "Zhušněné shrnutí co dělá obecně věcný a co technický správce"
             },
@@ -3157,7 +3534,10 @@
                 ".migrace z dokuwiki",
                 "pro správce",
                 "pro ajťáky",
-                "pro dodavatele"
+                "pro dodavatele",
+                "isvs a ais",
+                "Řízení a rozvoj IS",
+                "Digitální služby"
               ]
             },
             {
@@ -3168,7 +3548,10 @@
                 ".migrace z dokuwiki",
                 "pro správce",
                 "pro ajťáky",
-                "pro dodavatele"
+                "pro dodavatele",
+                "isvs a ais",
+                "Řízení a rozvoj IS",
+                "Digitální služby"
               ]
             },
             {
@@ -3181,7 +3564,10 @@
                 ".migrace z dokuwiki",
                 "pro správce",
                 "pro ajťáky",
-                "pro dodavatele"
+                "pro dodavatele",
+                "isvs a ais",
+                "Řízení a rozvoj IS",
+                "Digitální služby"
               ]
             },
             {
@@ -3192,7 +3578,10 @@
                 ".migrace z dokuwiki",
                 "pro správce",
                 "pro ajťáky",
-                "pro dodavatele"
+                "pro dodavatele",
+                "isvs a ais",
+                "Řízení a rozvoj IS",
+                "Digitální služby"
               ]
             },
             {
@@ -3203,7 +3592,10 @@
                 "znalosti EG",
                 ".migrace z dokuwiki",
                 "pro manažery",
-                "pro správce"
+                "pro správce",
+                "isvs a ais",
+                "Řízení a rozvoj IS",
+                "Digitální služby"
               ]
             },
             {
@@ -3215,7 +3607,10 @@
                 "metodiky",
                 ".migrace z dokuwiki",
                 "pro správce",
-                "pro ajťáky"
+                "pro ajťáky",
+                "isvs a ais",
+                "Řízení a rozvoj IS",
+                "Digitální služby"
               ]
             }
           ]
@@ -3256,7 +3651,8 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro správce"
+                "pro správce",
+                "kybernetická bezpečnost"
               ]
             },
             {
@@ -3267,7 +3663,8 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro správce",
-                "pro ajťáky"
+                "pro ajťáky",
+                "kybernetická bezpečnost"
               ]
             },
             {
@@ -3281,7 +3678,8 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro správce",
-                "pro ajťáky"
+                "pro ajťáky",
+                "kybernetická bezpečnost"
               ]
             },
             {
@@ -3335,8 +3733,14 @@
               ]
             }
           ],
-          "type": "rozcestnik"
+          "type": "rozcestnik",
+          "tags": [
+            "metodiky"
+          ]
         }
+      ],
+      "tags": [
+        "metodiky"
       ]
     },
     {
