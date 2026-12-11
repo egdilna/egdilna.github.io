@@ -296,7 +296,8 @@
               "tags": [
                 "základní pilíře",
                 "Sekce",
-                "role ve veřejné správě"
+                "role ve veřejné správě",
+                "Oblast"
               ],
               "children": [
                 {
@@ -579,8 +580,8 @@
             "architektonické znalosti",
             "rozpracované",
             "Edukace",
-            "Sekce",
-            "základní pilíře"
+            "základní pilíře",
+            "Oblast"
           ],
           "hide_children": true,
           "sort_children": true
@@ -810,7 +811,8 @@
           "file": "informacni-systemy.md",
           "tags": [
             "Sekce",
-            "isvs a ais"
+            "isvs a ais",
+            "Oblast"
           ],
           "children": [
             {
@@ -1933,8 +1935,8 @@
           ],
           "tags": [
             "rozpracované",
-            "Sekce",
-            "spisová služba"
+            "spisová služba",
+            "Oblast"
           ],
           "hide_children": true,
           "sort_children": true
@@ -2099,9 +2101,9 @@
           "type": "rozcestnik",
           "tags": [
             "rozpracované",
-            "Sekce",
             "data",
-            "propojený datový fond"
+            "propojený datový fond",
+            "Oblast"
           ]
         },
         {
@@ -3434,7 +3436,8 @@
             "pro správce",
             "pro úřady",
             "Řízení a rozvoj IS",
-            "Řízení ICT"
+            "Řízení ICT",
+            "Oblast"
           ],
           "sort_children": true
         },
@@ -3447,8 +3450,7 @@
             "Řízení a rozvoj IS",
             "pro správce",
             "pro ajťáky",
-            "isvs a ais",
-            "Digitální služby"
+            "isvs a ais"
           ],
           "children": [
             {
@@ -3461,8 +3463,7 @@
                 "pro manažery",
                 "pro správce",
                 "isvs a ais",
-                "Řízení a rozvoj IS",
-                "Digitální služby"
+                "Řízení a rozvoj IS"
               ],
               "perex": "Zhušněné shrnutí co dělá obecně věcný a co technický správce"
             },
@@ -3477,8 +3478,7 @@
                 "pro ajťáky",
                 "pro dodavatele",
                 "isvs a ais",
-                "Řízení a rozvoj IS",
-                "Digitální služby"
+                "Řízení a rozvoj IS"
               ]
             },
             {
@@ -3491,8 +3491,7 @@
                 "pro ajťáky",
                 "pro dodavatele",
                 "isvs a ais",
-                "Řízení a rozvoj IS",
-                "Digitální služby"
+                "Řízení a rozvoj IS"
               ]
             },
             {
@@ -3507,8 +3506,7 @@
                 "pro ajťáky",
                 "pro dodavatele",
                 "isvs a ais",
-                "Řízení a rozvoj IS",
-                "Digitální služby"
+                "Řízení a rozvoj IS"
               ]
             },
             {
@@ -3521,8 +3519,7 @@
                 "pro ajťáky",
                 "pro dodavatele",
                 "isvs a ais",
-                "Řízení a rozvoj IS",
-                "Digitální služby"
+                "Řízení a rozvoj IS"
               ]
             },
             {
@@ -3535,8 +3532,7 @@
                 "pro manažery",
                 "pro správce",
                 "isvs a ais",
-                "Řízení a rozvoj IS",
-                "Digitální služby"
+                "Řízení a rozvoj IS"
               ]
             },
             {
@@ -3550,8 +3546,7 @@
                 "pro správce",
                 "pro ajťáky",
                 "isvs a ais",
-                "Řízení a rozvoj IS",
-                "Digitální služby"
+                "Řízení a rozvoj IS"
               ]
             }
           ]
