@@ -1504,8 +1504,7 @@
               "file": "procesy-spisove-sluzby.md",
               "tags": [
                 "spisová služba",
-                "pro úřady",
-                "dokumenty"
+                "pro úřady"
               ]
             },
             {
@@ -1515,8 +1514,7 @@
               "tags": [
                 "spisová služba",
                 "legislativa",
-                "pro úřady",
-                "dokumenty"
+                "pro úřady"
               ]
             },
             {
@@ -1541,8 +1539,7 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "spisová služba",
-                "dokumenty"
+                "spisová služba"
               ]
             },
             {
@@ -1553,8 +1550,7 @@
                 "spisová služba",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery",
-                "dokumenty"
+                "pro manažery"
               ]
             },
             {
@@ -1565,8 +1561,7 @@
                 "spisová služba",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro dodavatele",
-                "dokumenty"
+                "pro dodavatele"
               ],
               "perex": "Jaké jsou základní objekty a entity spisové služby"
             },
@@ -1581,8 +1576,7 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro správce",
-                "pro dodavatele",
-                "dokumenty"
+                "pro dodavatele"
               ]
             },
             {
@@ -1595,8 +1589,7 @@
                 "spisová služba",
                 ".migrace z dokuwiki",
                 "pro správce",
-                "pro dodavatele",
-                "dokumenty"
+                "pro dodavatele"
               ]
             },
             {
@@ -1611,7 +1604,6 @@
                 "pro správce",
                 "pro dodavatele",
                 "spisová služba",
-                "dokumenty",
                 "Řízení a rozvoj IS"
               ]
             },
@@ -1624,8 +1616,7 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro správce",
-                "pro dodavatele",
-                "dokumenty"
+                "pro dodavatele"
               ]
             },
             {
@@ -1635,8 +1626,7 @@
               "tags": [
                 "spisová služba",
                 ".migrace z dokuwiki",
-                "pro úřady",
-                "dokumenty"
+                "pro úřady"
               ]
             },
             {
@@ -1645,8 +1635,7 @@
               "file": "include-popis-procesu-spisove-sluzby.md",
               "tags": [
                 ".migrace z dokuwiki",
-                "spisová služba",
-                "dokumenty"
+                "spisová služba"
               ],
               "hidden": true
             },
@@ -1658,8 +1647,7 @@
                 "spisová služba",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery",
-                "dokumenty"
+                "pro manažery"
               ],
               "perex": "Tato kapitola obsahuje pomeřně podrobný rámec legislativy pro spisovou službu a jeho vysvětlení v kontextu potřeb původce."
             },
@@ -1671,8 +1659,7 @@
                 "spisová služba",
                 "Klíčová EG legislativa",
                 ".migrace z dokuwiki",
-                "pro úřady",
-                "dokumenty"
+                "pro úřady"
               ],
               "perex": "Svatá trojice, zákon, vyhláška a standard"
             },
@@ -1684,8 +1671,7 @@
                 "spisová služba",
                 "Klíčová EG legislativa",
                 ".migrace z dokuwiki",
-                "pro úřady",
-                "dokumenty"
+                "pro úřady"
               ],
               "perex": "Podrobnější popis zákona ke spisové službě"
             },
@@ -1697,8 +1683,7 @@
                 "spisová služba",
                 "Klíčová EG legislativa",
                 ".migrace z dokuwiki",
-                "pro úřady",
-                "dokumenty"
+                "pro úřady"
               ],
               "perex": "Podrobnější popis procesní vyhlášky ke spisové službě"
             },
@@ -1710,8 +1695,7 @@
                 "spisová služba",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "pro manažery",
-                "dokumenty"
+                "pro manažery"
               ]
             },
             {
@@ -1721,8 +1705,7 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "spisová služba",
-                "dokumenty"
+                "spisová služba"
               ]
             },
             {
@@ -1734,8 +1717,7 @@
                 "spisová služba",
                 "Záludnosti EG",
                 ".migrace z dokuwiki",
-                "pro úřady",
-                "dokumenty"
+                "pro úřady"
               ]
             },
             {
@@ -1774,8 +1756,7 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "spisová služba",
-                "dokumenty"
+                "spisová služba"
               ]
             },
             {
@@ -1786,8 +1767,7 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro architekty",
-                "spisová služba",
-                "dokumenty"
+                "spisová služba"
               ]
             },
             {
@@ -1799,7 +1779,6 @@
                 "pro úřady",
                 "pro architekty",
                 "spisová služba",
-                "dokumenty",
                 "propojený datový fond"
               ]
             },
@@ -1812,7 +1791,6 @@
                 "pro úřady",
                 "pro architekty",
                 "spisová služba",
-                "dokumenty",
                 "propojený datový fond"
               ]
             },
@@ -1825,8 +1803,7 @@
                 ".migrace z dokuwiki",
                 "pro manažery",
                 "pro architekty",
-                "spisová služba",
-                "dokumenty"
+                "spisová služba"
               ],
               "perex": "Rozdělení procesů do určitých logických skupin dle výkonu a rozsahu povinností"
             },
@@ -1837,8 +1814,7 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "spisová služba",
-                "dokumenty"
+                "spisová služba"
               ]
             },
             {
@@ -1848,8 +1824,7 @@
               "tags": [
                 "spisová služba",
                 ".migrace z dokuwiki",
-                "pro úřady",
-                "dokumenty"
+                "pro úřady"
               ],
               "perex": "Doporučení knih ke spisové službě. Pozor ale na aktuálnost vzhledem ke změnám legislativy."
             },
@@ -1860,8 +1835,7 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "spisová služba",
-                "dokumenty"
+                "spisová služba"
               ]
             },
             {
@@ -1872,8 +1846,7 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro manažery",
-                "spisová služba",
-                "dokumenty"
+                "spisová služba"
               ]
             },
             {
@@ -1882,8 +1855,7 @@
               "file": "cast-o-spisove-sluzbe-obecne.md",
               "tags": [
                 ".migrace z dokuwiki",
-                "spisová služba",
-                "dokumenty"
+                "spisová služba"
               ],
               "hidden": true
             },
@@ -1907,8 +1879,7 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "spisová služba",
-                "dokumenty"
+                "spisová služba"
               ]
             },
             {
@@ -1918,8 +1889,7 @@
               "tags": [
                 "spisová služba",
                 ".migrace z dokuwiki",
-                "pro úřady",
-                "dokumenty"
+                "pro úřady"
               ]
             },
             {
@@ -1932,8 +1902,7 @@
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro správce",
-                "pro dodavatele",
-                "dokumenty"
+                "pro dodavatele"
               ],
               "perex": "\"Ministerstvo vnitra zpracovalo rozbor a přehled změn legislativy ke spisové službě a to zejména novelizace vyhlášky o podrobnostech výkonu spisové služby a národního standardu pro elektronické systémy spisové služby.\""
             },
@@ -1944,8 +1913,7 @@
               "tags": [
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "spisová služba",
-                "dokumenty"
+                "spisová služba"
               ]
             },
             {
@@ -1956,8 +1924,7 @@
                 ".migrace z dokuwiki",
                 "pro správce",
                 "pro dodavatele",
-                "spisová služba",
-                "dokumenty"
+                "spisová služba"
               ]
             },
             {
@@ -1968,8 +1935,7 @@
                 "tip eg",
                 ".migrace z dokuwiki",
                 "pro úřady",
-                "spisová služba",
-                "dokumenty"
+                "spisová služba"
               ]
             }
           ],
@@ -1977,8 +1943,7 @@
             "dopsat",
             "Oblast",
             "rozpracované",
-            "spisová služba",
-            "dokumenty"
+            "spisová služba"
           ],
           "hide_children": true,
           "sort_children": true
@@ -2502,8 +2467,7 @@
                 "pro architekty",
                 "pro ajťáky",
                 "pro dodavatele",
-                "architektonické znalosti",
-                "dokumenty"
+                "architektonické znalosti"
               ]
             },
             {
@@ -3039,8 +3003,7 @@
                 "pro úřady",
                 "pro manažery",
                 "Povinnosti úřadů",
-                "propojený datový fond",
-                "dokumenty"
+                "propojený datový fond"
               ]
             },
             {
