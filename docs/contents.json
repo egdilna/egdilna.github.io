@@ -1243,7 +1243,6 @@
               "file": "seznam-typizovane-aplikacni-sluzby-ais-skupina-ppdf-udaje.md",
               "tags": [
                 "Jak má fungovat ISVS",
-                "Rozvoj ISVS",
                 "Typizovaná architektura IS",
                 "Výměna dat ve veřejné správě",
                 ".migrace z dokuwiki",
@@ -1251,7 +1250,8 @@
                 "pro dodavatele",
                 "isvs a ais",
                 "propojený datový fond",
-                "typizovaný ais"
+                "typizovaný ais",
+                "Řízení a rozvoj IS"
               ]
             },
             {
@@ -1259,14 +1259,14 @@
               "title": "SPOI",
               "file": "spoi.md",
               "tags": [
-                "Rozvoj ISVS",
                 "Typizovaná architektura IS",
                 "Výměna dat ve veřejné správě",
                 ".migrace z dokuwiki",
                 "pro architekty",
                 "pro ajťáky",
                 "isvs a ais",
-                "integrace informačních systémů"
+                "integrace informačních systémů",
+                "Řízení a rozvoj IS"
               ],
               "perex": "SPOI nebo-li Single point of integration"
             },
@@ -1277,14 +1277,14 @@
               "tags": [
                 "Co je nutné zajistit u OVM",
                 "Jak má fungovat ISVS",
-                "Rozvoj ISVS",
                 "Typizovaná architektura IS",
                 "Výměna dat ve veřejné správě",
                 ".migrace z dokuwiki",
                 "pro architekty",
                 "pro ajťáky",
                 "isvs a ais",
-                "integrace informačních systémů"
+                "integrace informačních systémů",
+                "Řízení a rozvoj IS"
               ],
               "perex": "Co vše řeší integrační platforma a proč je důležitá"
             },
@@ -1383,13 +1383,13 @@
                 "důležité",
                 "znalosti EG",
                 "klíčové pojmy",
-                "Rozvoj ISVS",
                 "Úřady a OHA",
                 ".migrace z dokuwiki",
                 "pro manažery",
                 "pro správce",
                 "pro architekty",
-                "isvs a ais"
+                "isvs a ais",
+                "Řízení a rozvoj IS"
               ],
               "perex": "Čemu se neformálně říká kolaudační stanovisko k určenému informačnímu systému a proč je potřeba"
             },
@@ -1401,13 +1401,13 @@
                 "důležité",
                 "znalosti EG",
                 "klíčové pojmy",
-                "Rozvoj ISVS",
                 "Úřady a OHA",
                 ".migrace z dokuwiki",
                 "pro manažery",
                 "pro správce",
                 "pro architekty",
-                "isvs a ais"
+                "isvs a ais",
+                "Řízení a rozvoj IS"
               ],
               "perex": "Kdo a kdy a jak musí v rámci řízení rozvoje ISVS žádat o jaká stanoviska Odbor hlavního architekta"
             },
@@ -3452,7 +3452,6 @@
             "pro architekty",
             "pro správce",
             "pro úřady",
-            "Rozvoj ISVS",
             "Řízení a rozvoj IS",
             "Řízení ICT",
             "Sekce"
@@ -3477,7 +3476,6 @@
               "title": "Popis co dělá věcný a technický správce informačního systému",
               "file": "co-dela-vecny-a-technicky-spravce.md",
               "tags": [
-                "Rozvoj ISVS",
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro manažery",
