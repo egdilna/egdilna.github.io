@@ -20,8 +20,7 @@
       "file": "znalosti-eyg.md",
       "type": "sekce",
       "tags": [
-        "rozpracované",
-        "dopsat"
+        "rozpracované"
       ],
       "children": [
         {
@@ -296,7 +295,6 @@
               "type": "rozcestnik",
               "tags": [
                 "základní pilíře",
-                "Oblast",
                 "Sekce",
                 "role ve veřejné správě"
               ],
@@ -579,9 +577,9 @@
           ],
           "tags": [
             "architektonické znalosti",
-            "dopsat",
+            "rozpracované",
             "Edukace",
-            "Oblast",
+            "Sekce",
             "základní pilíře"
           ],
           "hide_children": true,
@@ -614,7 +612,7 @@
               "file": "zakon-o-informacnich-systemech-verejne-spravy.md",
               "tags": [
                 "legislativa",
-                "dopsat",
+                "rozpracované",
                 "pro úřady",
                 "pro manažery",
                 "pro správce"
@@ -811,7 +809,6 @@
           "title": "Informační systémy",
           "file": "informacni-systemy.md",
           "tags": [
-            "Oblast",
             "Sekce",
             "isvs a ais"
           ],
@@ -1242,15 +1239,13 @@
               "title": "Typizované služby AIS: Služby k propojenému datovému fondu a údajům",
               "file": "seznam-typizovane-aplikacni-sluzby-ais-skupina-ppdf-udaje.md",
               "tags": [
-                "Jak má fungovat ISVS",
-                "Typizovaná architektura IS",
-                "Výměna dat ve veřejné správě",
+                "isvs a ais",
+                "typizovaný ais",
+                "výměna údajů",
                 ".migrace z dokuwiki",
                 "pro architekty",
                 "pro dodavatele",
-                "isvs a ais",
                 "propojený datový fond",
-                "typizovaný ais",
                 "Řízení a rozvoj IS"
               ]
             },
@@ -1259,8 +1254,8 @@
               "title": "SPOI",
               "file": "spoi.md",
               "tags": [
-                "Typizovaná architektura IS",
-                "Výměna dat ve veřejné správě",
+                "typizovaný ais",
+                "výměna údajů",
                 ".migrace z dokuwiki",
                 "pro architekty",
                 "pro ajťáky",
@@ -1275,14 +1270,13 @@
               "title": "Integrační platforma",
               "file": "integracni-platforma.md",
               "tags": [
-                "Co je nutné zajistit u OVM",
-                "Jak má fungovat ISVS",
-                "Typizovaná architektura IS",
-                "Výměna dat ve veřejné správě",
+                "Povinnosti úřadů",
+                "isvs a ais",
+                "typizovaný ais",
+                "výměna údajů",
                 ".migrace z dokuwiki",
                 "pro architekty",
                 "pro ajťáky",
-                "isvs a ais",
                 "integrace informačních systémů",
                 "Řízení a rozvoj IS"
               ],
@@ -1522,7 +1516,6 @@
               "title": "Dva režimy datových schránek",
               "file": "dva-rezimy-datovych-schranek.md",
               "tags": [
-                "Datové schránky",
                 "Elektronická komunikace",
                 "dokumenty",
                 ".migrace z dokuwiki",
@@ -1657,7 +1650,7 @@
               "file": "trojice-legislativy-spisove-sluzby.md",
               "tags": [
                 "spisová služba",
-                "Klíčová EG legislativa",
+                "legislativa",
                 ".migrace z dokuwiki",
                 "pro úřady"
               ],
@@ -1669,7 +1662,7 @@
               "file": "zakon-499-2004-popis.md",
               "tags": [
                 "spisová služba",
-                "Klíčová EG legislativa",
+                "legislativa",
                 ".migrace z dokuwiki",
                 "pro úřady"
               ],
@@ -1681,7 +1674,7 @@
               "file": "vyhlaska-259-2012-popis.md",
               "tags": [
                 "spisová služba",
-                "Klíčová EG legislativa",
+                "legislativa",
                 ".migrace z dokuwiki",
                 "pro úřady"
               ],
@@ -1737,11 +1730,10 @@
               "title": "Správný digitální dokument je takový, který...",
               "file": "spravny-digitalni-dokument.md",
               "tags": [
-                "Co je nutné zajistit u OVM",
+                "Povinnosti úřadů",
                 "dokumenty",
                 "Důvěryhodnost",
                 "Elektronický podpis",
-                "Povinnosti úřadů",
                 "spisová služba",
                 "Záludnosti EG",
                 ".migrace z dokuwiki",
@@ -1940,9 +1932,8 @@
             }
           ],
           "tags": [
-            "dopsat",
-            "Oblast",
             "rozpracované",
+            "Sekce",
             "spisová služba"
           ],
           "hide_children": true,
@@ -1987,9 +1978,6 @@
               "file": "co-vedet-o-jednotlivych-druzich-konceptualnich-prvku.md",
               "tags": [
                 "Konceptuální modelování",
-                "Modelování znalostí",
-                "Znalostní architektura",
-                "Modelování dat",
                 ".migrace z dokuwiki",
                 "pro architekty",
                 "data",
@@ -2076,12 +2064,11 @@
               "file": "zakladni-konceptualni-prvky.md",
               "tags": [
                 "znalosti EG",
-                "KDM",
+                "Konceptuální modelování",
                 ".migrace z dokuwiki",
                 "pro architekty",
                 "data",
-                "propojený datový fond",
-                "Konceptuální modelování"
+                "propojený datový fond"
               ]
             },
             {
@@ -2111,8 +2098,8 @@
           ],
           "type": "rozcestnik",
           "tags": [
-            "dopsat",
-            "Oblast",
+            "rozpracované",
+            "Sekce",
             "data",
             "propojený datový fond"
           ]
@@ -2133,7 +2120,7 @@
           "tags": [
             "rozcestník",
             "znalosti EG",
-            "nepřehlédněte",
+            "důležité",
             "kde začít",
             ".migrace z dokuwiki",
             "pro úřady",
@@ -2372,7 +2359,6 @@
               "tags": [
                 "Informační koncepce",
                 "Řízení ICT",
-                "Tvorba IK OVS",
                 "metodiky",
                 ".migrace z dokuwiki",
                 "pro úřady",
@@ -2439,13 +2425,11 @@
               "title": "Zanesení vazeb ZAEG do architektury podle vrstev a oblastí",
               "file": "zaneseni-vazeb-zaeg-do-archimate.md",
               "tags": [
-                "ArchiMate",
-                "Typizovaná architektura IS",
-                "Využívání architektury",
-                "Znalostní architektura",
+                "architektonické znalosti",
+                "typizovaný ais",
+                "Konceptuální modelování",
                 ".migrace z dokuwiki",
-                "pro architekty",
-                "architektonické znalosti"
+                "pro architekty"
               ]
             },
             {
@@ -2629,7 +2613,6 @@
                 "důležité",
                 "naše práce",
                 "znalosti EG",
-                "Registr zastupování",
                 "Mandáty",
                 ".migrace z dokuwiki",
                 "pro úřady",
@@ -2644,8 +2627,8 @@
               "tags": [
                 "znalosti EG",
                 "důležité",
-                "Jak má fungovat ISVS",
-                "Co je nutné zajistit u OVM",
+                "isvs a ais",
+                "Povinnosti úřadů",
                 ".migrace z dokuwiki",
                 "pro úřady",
                 "pro lidi",
@@ -3014,9 +2997,8 @@
                 "důležité",
                 "znalosti EG",
                 "časté omyly",
-                "Co je nutné zajistit u OVM",
-                "dokumenty",
                 "Povinnosti úřadů",
+                "dokumenty",
                 "základní pilíře",
                 "Záludnosti EG",
                 "Vnitřní digitalizace",
@@ -3446,15 +3428,13 @@
           "tags": [
             ".další věci k is",
             "isvs a ais",
-            "Jak má fungovat ISVS",
-            "Oblast",
+            "Sekce",
             "pro ajťáky",
             "pro architekty",
             "pro správce",
             "pro úřady",
             "Řízení a rozvoj IS",
-            "Řízení ICT",
-            "Sekce"
+            "Řízení ICT"
           ],
           "sort_children": true
         },
@@ -3597,7 +3577,6 @@
                 "naše práce",
                 "Řízení a rozvoj IS",
                 "kybernetická bezpečnost",
-                "bezpečnost informací",
                 ".další věci k is",
                 "pro správce",
                 "pro ajťáky",
@@ -3898,7 +3877,7 @@
         }
       ],
       "tags": [
-        "Web",
+        "Webové stránky",
         "Sekce",
         "Edukace",
         "egovedu"
@@ -3916,7 +3895,7 @@
           "type": "systemova-stranka",
           "tags": [
             "nástroje",
-            "Web",
+            "Webové stránky",
             "naše práce",
             "Chlubit se tím"
           ],
