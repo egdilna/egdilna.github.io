@@ -2715,15 +2715,15 @@
    "klic": "par_5/odst_4",
    "citace": "§ 5 odst. 4",
    "zneni": "2026-01-01",
-   "text": "(4) V případě, že orgán veřejné moci, který není editorem údaje vedeného v základním registru nebo agendovém informačního systému, při své činnosti zjistí nesoulad údaje vedeného v základním registru nebo agendovém informačním systému se skutečným stavem, anebo vznikne-li u něj oprávněná pochybnost o správnosti údaje, uvědomí o tom neprodleně editora daného údaje.",
-   "nazev": "Povinná reklamace nesprávných údajů editorovi",
+   "text": "V případě, že orgán veřejné moci, který není editorem údaje vedeného v základním registru nebo agendovém informačního systému, při své činnosti zjistí nesoulad údaje vedeného v základním registru nebo agendovém informačním systému se skutečným stavem, anebo vznikne-li u něj oprávněná pochybnost o správnosti údaje, uvědomí o tom neprodleně editora daného údaje.",
+   "nazev": "Povinná reklamace nesprávných údajů editoroviPovinnost reklamace",
    "skupiny": [
-    "s-mvgukntz1v5j",
-    "s-mvthk1z0reum"
+    "s-mvi32tes9fqw",
+    "s-mvgu8bknkv6n"
    ],
-   "poznamka": "",
+   "poznamka": "To se týká skutečně všech údajů, tedy třeba i údajů v rámci agend v Registru práv a povinností apod.",
    "vytvoreno": "2026-11-19T10:36:50.000Z",
-   "upraveno": "2026-11-19T10:36:50.000Z"
+   "upraveno": "2026-12-30T09:07:34.477Z"
   },
   {
    "id": "v-mwnf124xhvj0",
